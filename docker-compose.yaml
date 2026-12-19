@@ -1,6 +1,6 @@
 services:
   web:
-    image: php:8.5.12-apache-trixie
+    image: docker.io/php:8.5.14-apache-trixie
     ports:
       - 8080:80
     volumes:

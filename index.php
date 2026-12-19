@@ -58,8 +58,16 @@
       La Forge des Joueurs entretient également des partenariats avec plusieurs acteurs du milieu ludique local.
     </p>
     <p>
-      L’adhésion à l’association est fixée à 20 € par an ou 10 € pour six mois. La première session est gratuite afin de permettre à chacun de découvrir l’association avant de s’engager.
+      L’adhésion à l’association est fixée à 20 € par an ou 10 € pour six mois.
+      Les deux premières sessions sont gratuites afin de permettre à chacun de découvrir l’association avant de s’engager.
     </p>
+
+    <a href="https://www.helloasso.com/associations/la-forge-des-joueurs/adhesions/adhesion-2027"
+      target="_blank"
+      rel="noopener"
+      class="lfdj-cta-btn lfdj-cta-btn--gold">
+      <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Adhérer à l'association
+    </a>
   </div>
 
 
@@ -157,7 +165,12 @@
 
   <section class="lfdj-agenda-single" id="calendar">
     <?php if($lfdj_agenda['featured']): $f = $lfdj_agenda['featured']; ?>
+
     <div class="lfdj-agenda-next lfdj-agenda-next--<?= $f['lieu'] ?>">
+      <a href="./calendrier.ics.php" download class="lfdj-agenda-download-link" aria-label="Télécharger le calendrier au format ICS">
+        <i class="fa-solid fa-download" aria-hidden="true"></i>
+        <span class="lfdj-agenda-download-format">.ICS</span>
+      </a>
       <span class="lfdj-agenda-next-eyebrow">Prochaine séance</span>
       <div class="lfdj-agenda-next-body">
         <strong class="lfdj-agenda-next-day"><?= $f['numero'] ?></strong>
@@ -180,19 +193,6 @@
     </ul>
     <?php endif; ?>
   </section>
-
-  <div class="lfdj-agenda-actions">
-    <a href="https://www.helloasso.com/associations/la-forge-des-joueurs/adhesions/adhesion-2026-1"
-      target="_blank"
-      rel="noopener"
-      class="lfdj-cta-btn lfdj-cta-btn--gold">
-      <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Adhérer à l'association</a>
-
-    <a href="./calendrier.ics.php" download class="lfdj-agenda-download-link" aria-label="Télécharger le calendrier au format ICS">
-      <i class="fa-solid fa-download" aria-hidden="true"></i>
-      <span class="lfdj-agenda-download-format">.ICS</span>
-    </a>
-  </div>
 
   <div class="lfdj-bloc-text">
     <iframe

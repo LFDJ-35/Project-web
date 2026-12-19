@@ -161,7 +161,7 @@
       <span class="lfdj-agenda-next-eyebrow">Prochaine séance</span>
       <div class="lfdj-agenda-next-body">
         <strong class="lfdj-agenda-next-day"><?= $f['numero'] ?></strong>
-        <span class="lfdj-agenda-next-month"><?= $f['mois'] ?></span>
+        <span class="lfdj-agenda-next-month"><?= $f['mois'] ?> <?= $f['annee'] ?></span>
         <a class="lfdj-agenda-next-venue" href="<?= $f['url'] ?>"><?= $f['label'] ?></a>
       </div>
     </div>
@@ -173,7 +173,7 @@
     <ul class="lfdj-agenda-rows">
       <?php foreach($lfdj_agenda['rows'] as $r): ?>
       <li class="lfdj-agenda-row lfdj-agenda-row--<?= $r['lieu'] ?>">
-        <span class="lfdj-agenda-row-date"><?= $r['numero'] ?> <?= $r['mois'] ?></span>
+        <span class="lfdj-agenda-row-date"><?= $r['numero'] ?> <?= $r['mois'] ?> <?= $r['annee'] ?></span>
         <a class="lfdj-agenda-row-venue" href="<?= $r['url'] ?>"><?= $r['label'] ?></a>
       </li>
       <?php endforeach; ?>
